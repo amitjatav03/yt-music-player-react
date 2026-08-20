@@ -1,0 +1,22 @@
+#sidebar {
+    width: 4rem;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+    padding: 1.5rem;
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: .7rem;
+    font-weight: bold;
+}
+
+.link-icons {
+    font-size: 1.7rem;
+}

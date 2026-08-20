@@ -1,0 +1,30 @@
+#songs-container {
+    width: 100%;
+    overflow-x: scroll;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+#songs-container::-webkit-scrollbar {
+    background-color: transparent;
+    height: 8px;
+    cursor: pointer;
+}
+
+#songs-container::-webkit-scrollbar-thumb {
+  background: gray;
+  border-radius: 50px;
+}
+
+#list-title {
+    font-size: 3rem;
+}
+
+#songs-list {
+    width: max-content;
+    height: 100%;
+    display: flex;
+    gap: 1rem;
+}

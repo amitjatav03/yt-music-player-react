@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "title": "Aari Aari",
+    "artist": "Shashwat Sachdev",
+    "album": "Dhurandhar: The Revenge",
+    "duration": "03:42",
+    "audio": "src/assets/songs/song1.mp3",
+    "cover": "src/assets/covers/song1.jpg",
+    "category": "Workout"
+  },
+  {
+    "id": 2,
+    "title": "Hum Pyaar Karne Wale",
+    "artist": "Qveen Herby, Anurag",
+    "album": "Hum Pyaar Karne Wale",
+    "duration": "04:15",
+    "audio": "src/assets/songs/song2.mp3",
+    "cover": "src/assets/covers/song2.jpg",
+    "category": "Romance"
+  },
+  {
+    "id": 3,
+    "title": "Winning Speech",
+    "artist": "Karan Aujla",
+    "album": "Street Dreams",
+    "duration": "02:56",
+    "audio": "src/assets/songs/song3.mp3",
+    "cover": "src/assets/covers/song3.jpg",
+    "category": "Party"
+  },
+  {
+    "id": 4,
+    "title": "Haan Tu Hain",
+    "artist": "KK",
+    "album": "Jannat",
+    "duration": "05:29",
+    "audio": "src/assets/songs/song4.mp3",
+    "cover": "src/assets/covers/song4.jpg",
+    "category": "Romance"
+  },
+  {
+    "id": 5,
+    "title": "Boyfriend",
+    "artist": "Karan Aujla",
+    "album": "Making Memories",
+    "duration": "03:18",
+    "audio": "src/assets/songs/song5.mp3",
+    "cover": "src/assets/covers/song5.jpg",
+    "category": "Party"
+  },
+  {
+    "id": 6,
+    "title": "Dil Na Diya",
+    "artist": "Kunal Ganjawala",
+    "album": "Krrish",
+    "duration": "05:22",
+    "audio": "src/assets/songs/song6.mp3",
+    "cover": "src/assets/covers/song6.jpg",
+    "category": "Workout"
+  },
+  {
+    "id": 7,
+    "title": "2 Khatole",
+    "artist": "Masoom Sharma",
+    "album": "2 Khatole",
+    "duration": "02:48",
+    "audio": "src/assets/songs/song7.mp3",
+    "cover": "src/assets/covers/song7.jpg",
+    "category": "Party"
+  },
+  {
+    "id": 8,
+    "title": "Chaiyya Chaiyya",
+    "artist": "Sukhwinder Singh",
+    "album": "Dil Se",
+    "duration": "06:54",
+    "audio": "src/assets/songs/song8.mp3",
+    "cover": "src/assets/covers/song8.jpg",
+    "category": "Feel Good"
+  },
+  {
+    "id": 9,
+    "title": "Kaho Na Kaho",
+    "artist": "Amir Jamal",
+    "album": "Murder",
+    "duration": "05:12",
+    "audio": "src/assets/songs/song9.mp3",
+    "cover": "src/assets/covers/song9.jpg",
+    "category": "Relax"
+  },
+  {
+    "id": 10,
+    "title": "Tere Liye",
+    "artist": "Atif Aslam, Shreya Ghoshal",
+    "album": "Prince",
+    "duration": "04:37",
+    "audio": "src/assets/songs/song10.mp3",
+    "cover": "src/assets/covers/song10.jpg",
+    "category": "Romance"
+  }
+]

@@ -1,0 +1,25 @@
+#main {
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(to bottom, #211815, #030303);
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+
+#main::-webkit-scrollbar {
+    background-color: transparent;
+    width: 8px;
+    cursor: pointer;
+}
+
+#main::-webkit-scrollbar-thumb {
+  background: gray;
+  border-radius: 50px;
+}
+
+#content-section {
+  height: calc(100vh - 9rem);
+  display: flex;
+  width: 100%;
+}

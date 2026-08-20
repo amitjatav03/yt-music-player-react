@@ -1,0 +1,88 @@
+#music-player {
+    width: 100%;
+    height: 4.5rem;
+    background-color: #212121;
+    position: fixed;
+    bottom: 0;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#timeline {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    height: 2px;
+    accent-color: red;
+    cursor: pointer;
+    background: red;
+}
+
+#player-left {
+    margin-left: 2rem;
+}
+
+#time {
+    font-weight: bold;
+    font-size: .9rem;
+    color: gray;
+}
+
+#time span {
+    color: gray;
+}
+
+#player-mid {
+    display: flex;
+}
+
+#song-img {
+    width: 4rem;
+    height: 2.5rem;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+#song-info h2 {
+    font-size: 1rem;
+}
+
+#song-info h3 {
+    font-size: .9rem;
+    color: gray;
+}
+
+
+
+#player-right {
+    margin-right: 2rem;
+}
+
+#player-left, #player-mid, #player-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.btn {
+    cursor: pointer;
+    font-size: 1.65rem;
+}
+
+#prev-btn {
+    margin-right: .3rem;
+}
+
+
+#player-right {
+    gap: 1.5rem;
+}
+
+
+#volume-slider {
+    accent-color: gray;
+    height: 3px;
+    cursor: pointer;
+}
